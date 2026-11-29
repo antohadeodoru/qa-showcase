@@ -1,3 +1,7 @@
+
+
+
+
 # Bug Reports — Bars Billiard Club
 
 **Target:** `https://bars-billiard-saratov.ru/`  
@@ -46,7 +50,7 @@
 * **Actual Result:** Content height expands abruptly during transition, pushing lower UI elements down and snapping them back.
 * **Notes:** Reproduces on `"Русский бильярд"` and `"Бильярдный словарик"`. Transitions on `"Пул восьмерка"` and `"Снукер"` are smooth without layout shifts.
 
-![BUG-02](./assets/For-BUG-02.mp4)
+[![BUG-02](./assets/For-BUG-02.mp4)](https://github.com/user-attachments/assets/396db231-20a2-4fcf-bf2f-fda1f3ce3d27)
 </details>
 
 <details open>
