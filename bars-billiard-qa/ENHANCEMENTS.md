@@ -13,6 +13,7 @@
 | **ENH-02** | Reorder main page sections and separate `"Tournaments"` and `"Live"` into dedicated pages | Main page & Navigation bar | Medium | Open |
 | **ENH-03** | Remove `"Адреса и телефоны филиалов →"` button, `"Контакты"` button on Live page, and standalone Contacts page | Footer, Live page, Contacts page | Low | Open |
 | **ENH-04** | Add input validation to Name, Last Name, and Phone fields in the Tournament message constructor | Main page — Tournament block | Medium | Open |
+| **ENH-05** | Rename section with questions from `#rules` to `#faq` | Main page — Questions block | Low | Open |
 
 ---
 
@@ -72,4 +73,19 @@
   * With valid input (`Name: Иван`, `Last name: Иванов`, `Phone: +79999999999`), `"Скопировано. Отправьте сообщение Александру в удобном мессенджере."` appears under `"Скопировать сообщение"`.
 
 ![ENH-04](./assets/For-ENH-04.png)
+</details>
+
+<details open>
+<summary><strong>ENH-05</strong> — Rename section with questions from `#rules` to `#faq`</summary>
+
+* **Page / Component:** Main page — Questions block
+* **Priority / Impact:** Low
+* **Current Behavior:** The FAQ section uses the misleading identifier `#rules`.
+* **Proposed Solution:** Rename section to more clarity to `#faq`
+* **Acceptance Criteria:**
+  * The section uses `id="faq"`.
+  * All corresponding internal navigation links are updated.
+  * Navigation to the FAQ section works correctly.
+  
+![ENH-05](./assets/For-ENH-05.png)
 </details>
