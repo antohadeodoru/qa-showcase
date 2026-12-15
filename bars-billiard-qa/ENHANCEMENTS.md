@@ -69,8 +69,17 @@
 * **Current Behavior:** Entering invalid values (e.g., `Name: выфвв%`, `Last name: выфвв%:463`, `Phone: 2345435412`) and clicking `"Скопировать сообщение"` still displays the success confirmation message without input validation.
 * **Proposed Solution:** Add validation rules for Name, Last Name, and Phone before allowing copy/success feedback: allow letters (plus hyphens/spaces) in Name and Last Name, and require a valid phone format (`+7` + 10 digits or standard 11-digit format). Display `"incorrect input"` under invalid fields when validation fails.
 * **Acceptance Criteria:**
-  * With `Name: выфвв%`, `Last name: выфвв%:463`, and `Phone: 2345435412`, `"incorrect input"` appears under invalid fields and the message is not marked as validly copied.
-  * With valid input (`Name: Иван`, `Last name: Иванов`, `Phone: +79999999999`), `"Скопировано. Отправьте сообщение Александру в удобном мессенджере."` appears under `"Скопировать сообщение"`.
+  * Name and Last Name fields accept letters,
+    spaces, and hyphens.
+  * Name and Last Name fields reject digits
+    and unsupported special characters.
+  * The Phone field accepts the specified
+    valid phone number formats.
+  * Invalid fields display validation messages.
+  * The message cannot be copied while any
+    field contains invalid input.
+  * Valid input allows the message to be copied
+    and displays a success confirmation.
 
 ![ENH-04](./assets/For-ENH-04.png)
 </details>
@@ -81,7 +90,7 @@
 * **Page / Component:** Main page — Questions block
 * **Priority / Impact:** Low
 * **Current Behavior:** The FAQ section uses the misleading identifier `#rules`.
-* **Proposed Solution:** Rename section to more clarity to `#faq`
+* **Proposed Solution:** Rename the section identifier to `#faq` to improve semantic clarity and maintainability.
 * **Acceptance Criteria:**
   * The section uses `id="faq"`.
   * All corresponding internal navigation links are updated.

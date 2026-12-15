@@ -1,7 +1,3 @@
-
-
-
-
 # Bug Reports — Bars Billiard Club
 
 **Target:** `https://bars-billiard-saratov.ru/`  
@@ -15,7 +11,7 @@
 | ID | Summary | Section | Severity | Priority | Status |
 |---|---|---|---|---|---|
 | **BUG-01** | Cursor light effect is cropped near the border of the Overview block | `#top` | Low | Low | Open |
-| **BUG-02** | Expanding rule clause window shifts lower page elements down and back, causing a layout jump | `#howto` | Medium | Medium | Open |
+| **BUG-02** | Automatic transitions between billiard rules cause unexpected layout shifts | `#howto` | Low | Medium | Open |
 | **BUG-03** | `"Астраханская"` club Yandex Maps links open `"Features"` tab instead of `"Overview"` across 3 sections | `#clubs`, `#call`, `#contacts` | Low | Low | Open |
 | **BUG-04** | `"Telegram Александра ↗"` button opens generic Telegram welcome page instead of Alexander's profile | `#tournaments` | Medium | Medium | Open |
 | **BUG-05** | `"MAX"` and `"WhatsApp"` buttons in the Tournaments block are unclickable | `#tournaments` | Medium | Medium | Open |
@@ -94,7 +90,6 @@
   2. Click on the `"MAX"` and `"WhatsApp"` buttons.
 * **Expected Result:** Clicking `"MAX"` or `"WhatsApp"` opens the corresponding messenger chat/page.
 * **Actual Result:** Neither button responds to clicks.
-* **Notes:** Elements are rendered as static `<span>` tags without wrapping `<a>` anchor tags:
-  ```html
-  <span class="m">MAX</span>
-  <span class="m">WhatsApp</span>
+* **Notes:** The messenger controls are implemented
+  as static `<span>` elements rather than interactive links.
+</details>
