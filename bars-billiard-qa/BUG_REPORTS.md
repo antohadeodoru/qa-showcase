@@ -38,7 +38,7 @@
 <summary><strong>BUG-02</strong> — Expanding rule clause window shifts lower page elements down and back, causing a layout jump</summary>
 
 * **URL:** `https://bars-billiard-saratov.ru/#howto`
-* **Severity / Priority:** Medium / Medium
+* **Severity / Priority:** Low / Medium
 * **Steps to Reproduce:**
   1. Open `https://bars-billiard-saratov.ru/#howto`.
   2. Select `"Русский бильярд"` or `"Бильярдный словарик"` and wait for the auto-transition to the next rule clause.

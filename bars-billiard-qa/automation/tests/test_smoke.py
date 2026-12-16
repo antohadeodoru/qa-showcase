@@ -10,7 +10,7 @@ def test_homepage_available(page: Page):
 def test_homepage_title(homepage: Page):
     expect(homepage).to_have_title("Бильярдный клуб БАРС — бильярд в Саратове · Первомайская, 74 и Астраханская, 40А")
 
-def test_homeapge_heading(homepage: Page):
+def test_homepage_heading(homepage: Page):
     header_one = homepage.get_by_role("heading", level=1)
     expect(header_one).to_be_visible()
     expect(header_one).to_contain_text("БАРС")
